@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Product Details - PeppyScrap Luxury Fashion">
+    <title>Product Details | PeppyScrap</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="product-detail.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Peppy</span><span class="logo-accent">Scrap</span>
+            </a>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">All Products</a>
+            </nav>
+            <div class="header-actions">
+                <a href="index.html" class="back-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7" />
+                    </svg>
+                    Back to Store
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-container">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="separator">/</span>
+                <span id="breadcrumbBrand">Brand</span>
+                <span class="separator">/</span>
+                <span id="breadcrumbProduct">Product</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail-section">
+        <div class="container">
+            <div class="product-detail-grid">
+                <!-- Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image-container">
+                        <span class="product-detail-badge" id="productBadge"></span>
+                        <img id="mainImage" src="" alt="Product Image" class="main-image">
+                        <div class="image-zoom-overlay">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                                <path d="M11 8v6M8 11h6"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="thumbnail-strip" id="thumbnailStrip"></div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info-panel">
+                    <div class="brand-tag" id="productBrand"></div>
+                    <h1 class="product-title" id="productTitle"></h1>
+
+                    <div class="price-section">
+                        <span class="price-amount" id="productPrice"></span>
+                        <span class="price-note">Tax included. Shipping calculated at checkout.</span>
+                    </div>
+
+                    <div class="product-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">SKU</span>
+                            <span class="meta-value" id="productSku"></span>
+                        </div>
+                        <div class="meta-item" id="colorsSection" style="display: none;">
+                            <span class="meta-label">Available Colors</span>
+                            <div class="color-options" id="colorOptions"></div>
+                        </div>
+                    </div>
+
+                    <div class="action-buttons">
+                        <a href="#" id="buyNowBtn" class="action-btn primary-btn" target="_blank">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                                <line x1="3" y1="6" x2="21" y2="6"></line>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                            Buy Now on Ounass
+                        </a>
+                        <button id="addToWishlist" class="action-btn secondary-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                </path>
+                            </svg>
+                            Add to Wishlist
+                        </button>
+                    </div>
+
+                    <div class="product-features">
+                        <div class="feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                                <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                                <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                                <line x1="12" y1="20" x2="12.01" y2="20"></line>
+                            </svg>
+                            <span>Authentic Product</span>
+                        </div>
+                        <div class="feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <rect x="1" y="3" width="15" height="13"></rect>
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                            </svg>
+                            <span>Fast Delivery</span>
+                        </div>
+                        <div class="feature">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <polyline points="23 4 23 10 17 10"></polyline>
+                                <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                            </svg>
+                            <span>Easy Returns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommended Products -->
+    <section class="recommended-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-accent">You May Also Like</span>
+                    From the Same Brand
+                </h2>
+            </div>
+            <div class="recommended-grid" id="sameBrandProducts"></div>
+        </div>
+    </section>
+
+    <!-- More Recommendations -->
+    <section class="recommended-section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-accent">Similar Style</span>
+                    More Products You'll Love
+                </h2>
+            </div>
+            <div class="recommended-grid" id="similarProducts"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">Peppy</span><span class="logo-accent">Scrap</span>
+                    <p>Curating luxury fashion since 2024</p>
+                </div>
+                <div class="footer-links">
+                    <p>Data sourced from Ounass</p>
+                    <p>© 2024 PeppyScrap. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="product-detail.js"></script>
+</body>
+
+</html>
